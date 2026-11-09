@@ -1,1 +1,1 @@
-Graph Questions easy medium, medium
+Graph Questions easy medium, medium.
