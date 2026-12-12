@@ -2,7 +2,7 @@ import java.util.*;
 
 public class graph 
 {
-     //ye Edge class hai jiska hum arraylist banayenge
+     //Edge class hai jiska hum arraylist banayenge
     
     public static class Edge
     {
